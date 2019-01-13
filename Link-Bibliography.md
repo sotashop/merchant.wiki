@@ -1,5 +1,8 @@
 # Annotated Links
 
+http://developer.oanda.com/rest-live-v20/introduction/
+* Documentation for the oanda API
+
 https://financetrain.com/best-python-librariespackages-finance-financial-data-scientists/
 * Long list of potentially useful packages for financial analysis
 
